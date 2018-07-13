@@ -1,1 +1,4 @@
-Welcome to the StSLib wiki!
+## Features
+
+* [Actions](https://github.com/kiooeht/StSLib/wiki/Actions)
+* [Keywords](https://github.com/kiooeht/StSLib/wiki/Keywords)
