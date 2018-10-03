@@ -2,3 +2,4 @@
 
 * [Actions](https://github.com/kiooeht/StSLib/wiki/Actions)
 * [Keywords](https://github.com/kiooeht/StSLib/wiki/Keywords)
+* [Relic Hooks](https://github.com/kiooeht/StSLib/wiki/Relic-Hooks)
