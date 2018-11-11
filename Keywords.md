@@ -7,3 +7,4 @@ Purge | Removed until end of combat. Does NOT go to your exhaust pile. | `Abstra
 Retain | Not discarded at the end of your turn. | `AlwaysRetainField.alwaysRetain`
 Snecko | When drawn, this card randomizes its cost. | `SneckoField.snecko`
 Soulbound | Cannot be removed from your deck. | `SoulboundField.soulbound`
+Startup | Triggers at the start of each combat. | `StartupCard` interface
