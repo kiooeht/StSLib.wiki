@@ -10,6 +10,8 @@ OnAfterUseCardRelic | Mirrors the AbstractPower hook `onAfterUseCard` to relics
 BetterOnSmithRelic | An improvement to the ohSmith hook. Actually triggers on the smith happening and passes the smithed card.
 OnSkipCardRelic | Hook for when a card reward is skipped.
 OnRemoveCardFromMasterDeckRelic | Hook for when a card is removed from the master deck.
+OnLoseTempHpRelic | Hook for when owner loses Temporary Hp.
+OnLoseBlockRelic | Hook for when owner loses Block.
 
 For any of these, add them as an interface your relic implements.
 ```Java
