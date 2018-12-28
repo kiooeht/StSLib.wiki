@@ -6,6 +6,10 @@ InvisiblePower | Not a hook, makes a power not appear in a creature's list of po
 HealthBarRenderPower | Not a hook, allows powers to render on the hp bar like Poison.
 OnLoseTempHpPower | Hook for when the owner loses Temporary HP.
 OnLoseBlockPower | Hook for when the owner loses Block.
+OnMyBlockBrokenPower | Hook for when the owner's block is completely broken.
+BetterOnApplyPowerPower | An improvement to the onApplyPower hook. Allows you to negate the power being applied.
+TwoAmountPower | Not a hook, allows a power to have two numbers on it.
+NonStackablePower | Not a hook, allows the same power to non stack and choose when to stack or not stack.
 
 For any of these, add them as an interface your power implements.
 ```Java
