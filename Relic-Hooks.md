@@ -12,6 +12,7 @@ OnSkipCardRelic | Hook for when a card reward is skipped.
 OnRemoveCardFromMasterDeckRelic | Hook for when a card is removed from the master deck.
 OnLoseTempHpRelic | Hook for when owner loses Temporary Hp.
 OnLoseBlockRelic | Hook for when owner loses Block.
+OnPlayerDeathRelic | Hook for when the player dies. Can stop the player from dying.
 
 For any of these, add them as an interface your relic implements.
 ```Java
