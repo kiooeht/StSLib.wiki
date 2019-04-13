@@ -11,6 +11,7 @@ BetterOnApplyPowerPower | An improvement to the onApplyPower hook. Allows you to
 TwoAmountPower | Not a hook, allows a power to have two numbers on it.
 NonStackablePower | Not a hook, allows the same power to non stack and choose when to stack or not stack.
 BetterOnExhaustPower | An improvement to the onExhaust hook. Includes what CardGroup the card comes from and works for powers on monsters.
+OnPlayerDeathPower | Hook for when the player dies. Can stop the player from dying.
 
 For any of these, add them as an interface your power implements.
 ```Java
