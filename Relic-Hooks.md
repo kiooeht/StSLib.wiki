@@ -6,6 +6,8 @@ BetterOnLoseHpRelic | An improvement to the onLoseHp hook. Includes the DamageIn
 BetterOnUsePotionRelic | An improvement to the onUsePotion hook. Includes what potion was used.
 SuperRareRelic | Think Rare isn't rare enough? Make your relic super rare!
 OnReceivePowerRelic | Hook for when a buff/debuff is applied to the player.
+OnApplyPowerRelic | Hook for when the player applies a buff/debuff to something.
+OnAnyPowerAppliedRelic | Hook for when a buff/debuff is applied to any creature by any creature.
 OnAfterUseCardRelic | Mirrors the AbstractPower hook `onAfterUseCard` to relics
 BetterOnSmithRelic | An improvement to the ohSmith hook. Actually triggers on the smith happening and passes the smithed card.
 OnSkipCardRelic | Hook for when a card reward is skipped.
