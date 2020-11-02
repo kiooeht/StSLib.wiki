@@ -29,7 +29,9 @@ public class CoolCard extends CustomCard implements BranchingUpgradesCard
 ```
 
 # Common Keyword Icons
-Boolean SpireField on cards that, if set to true, will render small icons representing certain common keywords in the top-right of the card. If the icons are present, the tooltips for the card are automatically added. This allows the card text to not include them and saving some space.
+Boolean SpireField on cards that, if set to true, will render small icons representing certain common keywords in the top-right of the card. 
+If the icons are present, the tooltips for the card are automatically added. This allows the card text to not include them and saving some space.
+
 The following keywords can be replaced by an icon:
 Innate, Ethereal, Retain, Purge, and Exhaust.
 
