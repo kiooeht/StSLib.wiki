@@ -33,6 +33,7 @@ Boolean SpireField on cards that, if set to true, will render small icons repres
 If the icons are present, the tooltips for the card are automatically added. This allows the card text to not include them and saving some space.
 
 The following keywords can be replaced by an icon:
+
 Innate, Ethereal, Retain, Purge, and Exhaust.
 
 Implementation example:
