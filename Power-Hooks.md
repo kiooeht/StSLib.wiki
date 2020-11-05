@@ -7,7 +7,7 @@ OnLoseBlockPower | Hook for when the owner loses Block.
 OnLoseTempHpPower | Hook for when the owner loses Temporary HP.
 OnMyBlockBrokenPower | Hook for when the owner's block is completely broken.
 OnPlayerDeathPower | Hook for when the player dies. Can stop the player from dying.
-OnReceivePowerPower | Hook for when a buff/debuff is applied to the owner.
+OnReceivePowerPower | Hook for when a buff/debuff is applied to the owner. Can negate the buff/debuff.
 HealthBarRenderPower | Not a hook, allows powers to render on the hp bar like Poison.
 InvisiblePower | Not a hook, makes a power not appear in a creature's list of powers.
 NonStackablePower | Not a hook, allows the same power to non stack and choose when to stack or not stack.
