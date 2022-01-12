@@ -7,3 +7,6 @@ AddTemporaryHPAction | Add Temporary HP to the player or a monster.
 RemoveAllTemporaryHPAction | Removes all Temporary HP from the player or a monster.
 EvokeSpecificOrbAction | Evokes a given orb.
 TriggerPassiveAction | Triggers the passive ability of a given orb.
+SelectCardsAction | Select cards in a grid to do what you want.
+SelectCardsInHandAction | Select cards in hand. Visually same as Armaments, True Grit etc.
+DamageCallbackAction | Allows to easily make effects that deal with "unblocked damage dealt", eg. Wallop.
