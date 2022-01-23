@@ -92,9 +92,6 @@ public class TestCard extends CustomCard implements SpawnModificationCard {
 ## replaceWith  
 This method is called after **canSpawn** and allows you to replace the rolled card with a new card instance that will be checked against the currentRewardCards to see if it's a duplicate or not. By default, the card doesn't get modified.  
 Parameters:  
-**originalCard** AbstractCard  
-The card that would be added to the list.  
-
 **currentRewardCards** ArrayList\<AbstractCard\>   
 List of the cards that were already rolled excluding the card that calls this method. This is not guaranteed to contain all cards of the reward, it may even be empty at the time.  
   
@@ -109,13 +106,13 @@ public class TestCard extends CustomCard implements SpawnModificationCard {
     ...
 
     @Override
-    public AbstractCard replaceWith(AbstractCard originalCard, ArrayList<AbstractCard> currentRewardCards) {
+    public AbstractCard replaceWith(ArrayList<AbstractCard> currentRewardCards) {
         for(AbstractCard c : AbstractDungeon.player.masterDeck.group) {
             if(c.rarity == CardRarity.RARE) {
                 return new Pain();
             }
         }
-        return originalCard;
+        return this;
     }
 }
 ```  
