@@ -46,3 +46,101 @@ public class NoKeywordTextCard extends CustomCard
     }
 }
 ```
+
+# Spawn Modification Cards
+This is an interface you can implement on cards that allows you to fully control how and if a card will be spawned and what happens if it does.
+  
+This interface has 3 methods that achieve this:  
+
+## canSpawn  
+When the card implementing this parameter is rolled, this method gets called before it is added to the ArrayList containing the cards that will be in the card reward and before the code checks for duplicates.  
+  
+Parameters:   
+**currentRewardCards** ArrayList\<AbstractCard\>   
+List of the cards that were already rolled excluding the card that calls this method. This is not guaranteed to contain all cards of the reward, it may even be empty at the time.  
+  
+Return: boolean  
+Allows you to either let the card spawn by returning **true** or rolling a new card if you return **false**. By default, this method always returns **true**.  
+  
+Example:  
+The card has a 50% chance to actually spawn if rolled and you can only have one instance of it in your deck.
+```
+public class TestCard extends CustomCard implements SpawnModificationCard {
+    public TestCard(...)
+    ...
+
+    @Override
+    public boolean canSpawn(ArrayList<AbstractCard> currentRewardCards) {
+        //50% chance to not be allowed to spawn.
+        if(AbstractDungeon.cardRng.randomBoolean()) {
+            return false;
+        }
+        
+        //Player can't already have the card.
+        for(AbstractCard c : AbstractDungeon.player.masterDeck.group) {
+            if (c.cardID.equals(this.cardID)) {
+                return false;
+            }
+        }
+        
+        //Card will spawn.
+        return true;
+    }
+}
+```
+
+## replaceWith  
+This method is called after **canSpawn** and allows you to replace the rolled card with a new card instance that will be checked against the currentRewardCards to see if it's a duplicate or not. By default, the card doesn't get modified.  
+Parameters:  
+**originalCard** AbstractCard  
+The card that would be added to the list.  
+
+**currentRewardCards** ArrayList\<AbstractCard\>   
+List of the cards that were already rolled excluding the card that calls this method. This is not guaranteed to contain all cards of the reward, it may even be empty at the time.  
+  
+Return: AbstractCard  
+The instance of the card that gets added to the list. 
+  
+Example:
+If the player has a rare card in their deck, the card reward will contain a curse instead.
+```
+public class TestCard extends CustomCard implements SpawnModificationCard {
+    public TestCard(...)
+    ...
+
+    @Override
+    public AbstractCard replaceWith(AbstractCard originalCard, ArrayList<AbstractCard> currentRewardCards) {
+        for(AbstractCard c : AbstractDungeon.player.masterDeck.group) {
+            if(c.rarity == CardRarity.RARE) {
+                return new Pain();
+            }
+        }
+        return originalCard;
+    }
+}
+```  
+  
+## onRewardListCreated  
+This method allows you to make final modifications to any card in the list right before the card reward is created.  
+  
+Parameter:  
+**rewardCards** ArrayList\<AbstractCard\>  
+The list of cards that will be in the card reward.  
+  
+Example:  
+If this card is in a card reward, all other cards will be upgraded.  
+```
+public class TestCard extends CustomCard implements SpawnModificationCard {
+    public TestCard(...)
+    ...
+
+    @Override
+    public void onRewardListCreated(ArrayList<AbstractCard> rewardCards) {
+        for(AbstractCard c : rewardCards) {
+            if (c != this && c.canUpgrade()) {
+                c.upgrade();
+            }
+        }
+    }
+}
+```
