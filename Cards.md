@@ -64,7 +64,7 @@ Allows you to either let the card spawn by returning **true** or rolling a new c
   
 Example:  
 The card has a 50% chance to actually spawn if rolled and you can only have one instance of it in your deck.
-```
+```Java
 public class TestCard extends CustomCard implements SpawnModificationCard {
     public TestCard(...)
     ...
@@ -103,7 +103,7 @@ The instance of the card that gets added to the list.
   
 Example:
 If the player has a rare card in their deck, the card reward will contain a curse instead.
-```
+```Java
 public class TestCard extends CustomCard implements SpawnModificationCard {
     public TestCard(...)
     ...
@@ -129,7 +129,7 @@ The list of cards that will be in the card reward.
   
 Example:  
 If this card is in a card reward, all other cards will be upgraded.  
-```
+```Java
 public class TestCard extends CustomCard implements SpawnModificationCard {
     public TestCard(...)
     ...
