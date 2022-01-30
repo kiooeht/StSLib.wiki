@@ -1,10 +1,10 @@
 ## Making Block Modifiers
 To make a block modifier, simply make a new class that extends AbstractBlockModifier and override the methods you wish to use. Your block mod always overrides getName and getDescription so the Block Manager can display your Block successfully. Whenever a creature gains block that has been augmented with a block modifier, it will render an extra icon next to the normal Block symbol that you can hover for the name and description of the block mod.
 
-### Example Custom Block Type
+### Example Block Modifier
 This is an example of a Block Type that only decreases by 5 at the start of your turn, but when it does decrease this way, you gain Vigor equal to the amount lost
 ```Java
-public class SpicyBlock extends AbstractCustomBlockType {
+public class SpicyBlock extends AbstractBlockModifier {
 
     public static final String ID = YourModID.makeID("SpicyBlock");
     public final CardStrings cardStrings = CardCrawlGame.languagePack.getCardStrings(ID);
