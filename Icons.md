@@ -1,5 +1,7 @@
 ### Making custom icons
-To make a custom icon, first make an icon class by extending AbstractCustomIcon. Your icon requires an ID (which should be prefixed with your mod ID just like making cards and powers), as well as a Texture or TextureAtlas so it knows what to render. By default, icons will render the same size as the small energy orb `[E]`, though this can be overridden.
+There may be times where you may want to add an icon to a keyword tooltip for flavor, or even replace a keyword on a card with an icon entirely, such as using an icon to denote different damage types. For this, we have support for adding custom icons like using the small energy orb [E].
+
+To make an icon, first make an icon class by extending AbstractCustomIcon. Your icon requires an ID (which should be prefixed with your mod ID just like making cards and powers), as well as a Texture or TextureAtlas so it knows what to render. By default, icons will render the same size as the small energy orb `[E]`, though this can be overridden.
 
 The following is an example Icon using the string "Electric" with makeID. The code for using this this Icon will be `[ShadowSiren:ElectricIcon]`, as the `[` and `Icon]` parts are automatically added.
 ```Java
