@@ -6,3 +6,4 @@
 * [Relic Hooks](https://github.com/kiooeht/StSLib/wiki/Relic-Hooks)
 * [Power Hooks](https://github.com/kiooeht/StSLib/wiki/Power-Hooks)
 * [Custom Targeting](https://github.com/kiooeht/StSLib/wiki/Custom-Targeting)
+* [Icons](https://github.com/kiooeht/StSLib/wiki/Icons)
