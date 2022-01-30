@@ -1,4 +1,4 @@
-### Making custom icons
+## Making custom icons
 There may be times where you may want to add an icon to a keyword tooltip for flavor, or even replace a keyword on a card with an icon entirely, such as using an icon to denote different damage types. For this, we have support for adding custom icons like using the small energy orb [E].
 
 To make an icon, first make an icon class by extending AbstractCustomIcon. Your icon requires an ID (which should be prefixed with your mod ID just like making cards and powers), as well as a Texture or TextureAtlas so it knows what to render. By default, icons will render the same size as the small energy orb, though this can be overridden.
@@ -38,7 +38,7 @@ This Icon has been created, but we still need to register it to be able to use i
     }
 ```
 
-### Using Icons in Descriptions
+## Using Icons in Descriptions
 Icons can be added to the descriptions of cards, as well as in tooltips such as power tips, keyword tips, and relic descriptions (basically anywhere you would reasonably use [E]). To use an Icon in your text, simply add the icon code to the text string.
 
 **Cards** - Icons will work in the same was as [E] in the descriptions.
