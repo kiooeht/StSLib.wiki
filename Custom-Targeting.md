@@ -7,7 +7,7 @@ Three things are required.
 3. Registering your custom targeting
 
 For an example, this is an implementation of targeting the player or an enemy, which you can use if it happens to be what you need.
-https://github.com/kiooeht/StSLib/blob/master/src/main/java/com/evacipated/cardcrawl/mod/stslib/cards/targeting/SelfOrEnemyTargeting.java#L23
+https://github.com/kiooeht/StSLib/blob/master/src/main/java/com/evacipated/cardcrawl/mod/stslib/cards/targeting/SelfOrEnemyTargeting.java
 
 At the top, you can see
 ```
