@@ -7,3 +7,4 @@
 * [Power Hooks](https://github.com/kiooeht/StSLib/wiki/Power-Hooks)
 * [Custom Targeting](https://github.com/kiooeht/StSLib/wiki/Custom-Targeting)
 * [Icons](https://github.com/kiooeht/StSLib/wiki/Icons)
+* [Damage Modifiers](https://github.com/kiooeht/StSLib/wiki/Damage-Modifiers)
