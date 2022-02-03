@@ -53,7 +53,7 @@ This is an interface you can implement on cards that allows you to fully control
 This interface has 3 methods that achieve this:  
 
 ## canSpawn  
-When the card implementing this parameter is rolled, this method gets called before it is added to the ArrayList containing the cards that will be in the card reward and before the code checks for duplicates.  
+When the card implementing this interface is rolled, this method gets called before it is added to the ArrayList containing the cards that will be in the card reward and before the code checks for duplicates.  
   
 Parameters:   
 **currentRewardCards** ArrayList\<AbstractCard\>   
@@ -90,7 +90,7 @@ public class TestCard extends CustomCard implements SpawnModificationCard {
 ```
 
 ## replaceWith  
-This method is called after **canSpawn** and allows you to replace the rolled card with a new card instance that will be checked against the currentRewardCards to see if it's a duplicate or not. By default, the card doesn't get modified.  
+This method is called if **canSpawn** returns **true** and allows you to replace the rolled card with a new card instance that will be checked against the currentRewardCards to see if it's a duplicate or not. By default, the card doesn't get modified.  
   
 Parameters:  
 **currentRewardCards** ArrayList\<AbstractCard\>   
@@ -120,6 +120,7 @@ public class TestCard extends CustomCard implements SpawnModificationCard {
   
 ## onRewardListCreated  
 This method allows you to make final modifications to any card in the list right before the card reward is created.  
+**Note**: I advise against replacing cards at this stage because **AbstractRelic:onPreviewObtainCard** and upgrade chances have already been calculated before this point.
   
 Parameter:  
 **rewardCards** ArrayList\<AbstractCard\>  
