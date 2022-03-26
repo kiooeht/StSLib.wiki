@@ -9,9 +9,7 @@ public class SpicyBlock extends AbstractBlockModifier {
     public static final String ID = YourModID.makeID("SpicyBlock");
     public final CardStrings cardStrings = CardCrawlGame.languagePack.getCardStrings(ID);
 
-    public SpicyBlock(AbstractCreature owner, int amount) {
-        super(owner, amount);
-    }
+    public SpicyBlock() {}
 
     @Override
     public int amountLostAtStartOfTurn() {
