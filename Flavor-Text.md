@@ -21,7 +21,7 @@ Flavor text for potions is now available!  Use `PotionFlavorFields` instead of `
 ![Miasma](https://user-images.githubusercontent.com/56576391/167800468-03b1be7d-4944-43dc-a379-03173e340631.png)
 Traditional box
 
-![Blink](https://user-images.githubusercontent.com/56576391/167800642-03d65b37-b476-470c-9cad-96ae8553b6a3.png)
-White box
+![Fist](https://user-images.githubusercontent.com/56576391/167800931-a0103854-3445-474e-9fb5-c51f14f21efa.png)
+Default "White Box".  Colors are set to purple and white.
 
 </p>
