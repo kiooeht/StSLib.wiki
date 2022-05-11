@@ -9,3 +9,4 @@
 * [Icons](https://github.com/kiooeht/StSLib/wiki/Icons)
 * [Damage Modifiers](https://github.com/kiooeht/StSLib/wiki/Damage-Modifiers)
 * [Block Modifiers](https://github.com/kiooeht/StSLib/wiki/Block-Modifiers)
+* [Flavor Text](https://github.com/kiooeht/StSLib/wiki/Flavor-Text)
