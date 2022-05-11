@@ -1,1 +1,1 @@
-Placeholder
+You can make your damage numbers take on a different color by setting some spire fields on the AbstractGameAction that is doing the damage.
