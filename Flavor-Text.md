@@ -12,3 +12,7 @@ If for some reason you need to modify or read the flavor text in your code, ther
  `CardStringsFlavorField.FLAVOR` for the field in a CardStrings object, and `AbstractCardFlavorFields.flavor` for the field in an AbstractCard object.
 
 It is recommended that you change the box color and text color from their default values.  Cards can have the color of the flavor text box set with the SpireField `AbstractCardFlavorFields.boxColor`.  They can also have the color of their text set with the SpireField `AbstractCardFlavorFields.textColor`.
+
+The box type can also be set with `AbstractCardFlavorFields.boxType`.  WHITE is a white box with grey edges.  Setting the color is straightforward and the edges of the box are darker than the central part.  TRADITIONAL looks like a normal tip before applying color, so when you apply a light color it will still be darker.  The edges are also lighter than the central part.  CUSTOM is where you supply your own images for the box.  `AbstractCardFlavorFields.boxTop` needs to be set to a Texture object, this is an image for the top part of the box.  Ditto for boxMid and boxBot.  The middle texture will get stretched depending on the height of the box, so keep that in mind when designing a texture.
+
+Flavor text for potions is now available!  Use `PotionFlavorFields` instead of `AbstractCardFlavorFields`.  The options are the same.
