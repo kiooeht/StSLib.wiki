@@ -17,8 +17,12 @@ The box type can also be set with `AbstractCardFlavorFields.boxType`.  WHITE is 
 
 Flavor text for potions is now available!  Use `PotionFlavorFields` instead of `AbstractCardFlavorFields`.  The options are the same.
 
-![Miasma](https://user-images.githubusercontent.com/56576391/167800468-03b1be7d-4944-43dc-a379-03173e340631.png)
-<p align="center"> Traditional box </p>
+<br/><br/>
 
-![Fist](https://user-images.githubusercontent.com/56576391/167800931-a0103854-3445-474e-9fb5-c51f14f21efa.png)
-Default "White Box".  Colors are set to purple and white.
+![Fist](https://user-images.githubusercontent.com/56576391/167802823-e6f76221-256e-4dc4-90ea-e7b5223f357a.png)
+<p align="center"> Flavor text on a card. <\p>
+
+<br/><br/>
+
+![PotionFlavor](https://user-images.githubusercontent.com/56576391/167801617-d4e69ef1-2a8a-4f20-8560-b0bb7a19887a.png)
+<p align="center"> Flavor text on a potion. </p>
