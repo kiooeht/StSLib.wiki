@@ -1,1 +1,2 @@
-You can make your damage numbers take on a different color by setting some spire fields on the AbstractGameAction that is doing the damage.
+You can make your damage numbers take on a different color by setting some spire fields on the AbstractGameAction that is doing the damage.  Setting `DamageActionColorField.damageColor` takes a Color object and sets the color.  `DamageActionColorField.fadeSpeed` takes a FadeSpeed enum to set the speed at which the color fades to white.  The options are NONE, SLOW, SLOWISH, MODERATE, and FAST.  FAST is the same speed the game normally uses.  You can also make the damage numbers cycle through colors quickly by setting `DamageActionColorField.rainbow` to true.  This will cause the other parameters to be ignored.
+
