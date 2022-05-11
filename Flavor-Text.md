@@ -16,9 +16,10 @@ It is recommended that you change the box color and text color from their defaul
 The box type can also be set with `AbstractCardFlavorFields.boxType`.  WHITE is a white box with grey edges.  Setting the color is straightforward and the edges of the box are darker than the central part.  TRADITIONAL looks like a normal tip before applying color, so when you apply a light color it will still be darker.  The edges are also lighter than the central part.  CUSTOM is where you supply your own images for the box.  `AbstractCardFlavorFields.boxTop` needs to be set to a Texture object, this is an image for the top part of the box.  Ditto for boxMid and boxBot.  The middle texture will get stretched depending on the height of the box, so keep that in mind when designing a texture.
 
 Flavor text for potions is now available!  Use `PotionFlavorFields` instead of `AbstractCardFlavorFields`.  The options are the same.
-
+<p align="center">
 ![Miasma](https://user-images.githubusercontent.com/56576391/167800468-03b1be7d-4944-43dc-a379-03173e340631.png)
 Traditional box
 
 ![Blink](https://user-images.githubusercontent.com/56576391/167800642-03d65b37-b476-470c-9cad-96ae8553b6a3.png)
 White box
+</p>
