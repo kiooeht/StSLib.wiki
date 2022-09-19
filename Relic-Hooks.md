@@ -16,7 +16,9 @@ OnRemoveCardFromMasterDeckRelic | Hook for when a card is removed from the maste
 OnLoseTempHpRelic | Hook for when owner loses Temporary Hp.
 OnLoseBlockRelic | Hook for when owner loses Block.
 OnPlayerDeathRelic | Hook for when the player dies. Can stop the player from dying.
-
+DamageModApplyingRelic | Hook for when a DamageInfo is created with the player as a source with the purpose of applying Damage Mods.
+OnCreateBlockInstanceRelic | Hook for when the player gains Block with the purpose of applying Block Mods.
+ 
 For any of these, add them as an interface your relic implements.
 ```Java
 public class MyRelic extends AbstractRelic implements OnChannelRelic
