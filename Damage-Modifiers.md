@@ -171,7 +171,7 @@ void onAddedDamageModsToDamageInfo(DamageInfo info, Object instigator)
 
 `modsToPush` takes the same params as the previous, and returns a list of damage mods you want to add. Of note, this will also emulate adding mods for the purpose of damage calculation within a cards applyPowers and calculateCardDamage hooks. For instance, pushing a mod that deals double damage to enemies with full hp will render the increased damage on the card even though no DamageInfo is created yet.
 
-`onAddedDamageModsToDamageInfo` is an optional hook that triggers upon this _actually_ applying damage mods to a DamageInfo. It is not called when pushing mods for the purpose of card damage calculation. This acts as an easy way to know the power actually triggered in a tangible way. An example use case would be if a power only applied a damage mod to the next 3 cards you play, this hook can be used to reduce the power.
+`onAddedDamageModsToDamageInfo` is an optional hook that triggers upon this _actually_ applying damage mods to a DamageInfo. It is not called when pushing mods for the purpose of card damage calculation. This acts as an easy way to know the power actually triggered in a tangible way. An example use case would be if a power only applied a damage mod to the next 3 cards you play, this hook can be used to reduce the power. If you do this route, do be mindful that if a card creates 2 damageinfos, this hook will get called twice for that card.
 
 ### Example Power
 This power applies FireDamage to Attack cards if they dont already have FireDamage, and will not trigger on DamageInfos created from other instigators such as Orbs
