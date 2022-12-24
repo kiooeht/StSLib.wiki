@@ -18,6 +18,7 @@ OnLoseBlockRelic | Hook for when owner loses Block.
 OnPlayerDeathRelic | Hook for when the player dies. Can stop the player from dying.
 DamageModApplyingRelic | Hook for when a DamageInfo is created with the player as a source with the purpose of applying Damage Mods.
 OnCreateBlockInstanceRelic | Hook for when the player gains Block with the purpose of applying Block Mods.
+CardRewardSkipButtonRelic | Interface for a relic that adds a button to skip card rewards that trigger an effect, like Singing Bowl.
  
 For any of these, add them as an interface your relic implements.
 ```Java
