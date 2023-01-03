@@ -45,7 +45,7 @@ Then there's the [getHovered](https://github.com/kiooeht/StSLib/blob/master/src/
 Then the last step: registering it. This can be done at basically any time, but `postInitialize` is a good option.
 You can see this [here](https://github.com/kiooeht/StSLib/blob/master/src/main/java/com/evacipated/cardcrawl/mod/stslib/StSLib.java#L61); register your `CardTarget` and an instance of your `TargetHandler`.
 
-For an example of how a card would actually use this custom targeting:
+## Using Custom Targeting
 
 First, it would need to use the `CardTarget`. Set the card's CardTarget to your defined enum like you would with any other targeting option.
 Then, in the `use` method, access where you've stored the card's target. In the case of `SelfOrEnemyTargeting`, it might look like
