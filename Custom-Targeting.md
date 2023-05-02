@@ -23,7 +23,7 @@ To properly create a [TargetingHandler](https://github.com/kiooeht/StSLib/blob/m
 2. Define the following methods:
 ```
     public abstract void updateHovered(); //Update/check what valid target is currently hovered
-    public abstract void getHovered(); //Returns what is currently hovered (should just be null if none)
+    public abstract ? getHovered(); //Returns what is currently hovered (should just be null if none). ? is whatever the class you're targeting is.
     public abstract void clearHovered(); //Clear current target when leaving targeting mode
     public abstract boolean hasTarget(); //Whether a valid target is hovered
 ```
