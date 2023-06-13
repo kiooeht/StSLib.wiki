@@ -54,3 +54,6 @@ Just like damage mods, block mods autobind by default when applied to a card wit
 ```
 
 The Block Manager will then add your block to the list of block types for the owner. If the list is not empty, Block Manager will render UI icon next to their Block amount that shows the list of active blocks and their order. The Block Manager uses a **First In -> Last Out** system. If you add customs blocks 1, 2, 3 in that order, then when taking damage, block 3 will be the *first* to be reduced.
+
+### Using Block Modifiers on Cards
+Block Modifiers used innately on cards should override `isInherent` to return true, or they will end up duplicated.
