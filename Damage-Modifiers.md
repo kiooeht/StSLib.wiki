@@ -62,7 +62,7 @@ public class LeechDamage extends AbstractDamageModifier {
 
 ## Using Damage Modifiers on Cards
 
-To use a damage modifier that is always active on a card, the syntax is very similar to adding a card modifier: we use DamageModifierManager and add whatever modifier we want to `this`, being the card we are initializing. For these examples, we will assume that the damage mods have already been created.
+To use a damage modifier that is always active on a card, the syntax is very similar to adding a card modifier: we use DamageModifierManager and add whatever modifier we want to `this`, being the card we are initializing. For these examples, we will assume that the damage mods have already been created. Modifiers used innately on cards should override `isInherent` to return true, or they will end up duplicated.
 ```Java
     public ShadeFist() {
         super(ID, IMG, COST, TYPE, COLOR, RARITY, TARGET);
