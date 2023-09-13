@@ -1,6 +1,6 @@
 Adding an entirely new effect to a card is made _easier_ with cardmods, however, getting those effects to scale as the player might expect and _displaying_ that scaling is more cumbersome to do.
 
-`ExtraEffectModifier` is intended to make use of `DynamicProvider` to help make both of these things much easier to implement in a standardized fashion. It also includes features intended to make it easier to handle the stacking of similar modifiers.
+`ExtraEffectModifier` is intended to make use of [`DynamicProvider`](https://github.com/kiooeht/StSLib/wiki/DynamicProvider) to help make both of these things much easier to implement in a standardized fashion. It also includes features intended to make it easier to handle the stacking of similar modifiers.
 
 An extending class must implement a makeCopy as is standard with cardmods and must also implement an ID to be used for checking stackability, and then must specify what extra effects happen when `use` is called as well as what text will be added to the card.
 
