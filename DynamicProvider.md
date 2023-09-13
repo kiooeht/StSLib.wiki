@@ -75,5 +75,7 @@ public class ExampleCardmod extends AbstractCardModifier implements DynamicProvi
     }
 }
 ```
+The above code, when attached to a strike in game, looks like this:
+![example code implemented in game screenshot](https://i.imgur.com/hDBubwU.png)
 
 You can find a more complicated example of how to implement it in [`ExtraEffectModifier`](https://github.com/NellyDevo/StSLib/blob/dynamic-dynamics-and-extra-effects/src/main/java/com/evacipated/cardcrawl/mod/stslib/extraeffects/ExtraEffectModifier.java). TODO: CHANGE LINK TO NORMAL BRANCH
