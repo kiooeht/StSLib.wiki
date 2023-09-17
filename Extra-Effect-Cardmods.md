@@ -17,7 +17,7 @@ public class ExampleExtraEffect extends ExtraEffectModifier {
     }
 
     @Override
-    public void doExtraEffects(AbstractCard card, AbstractPlayer p, AbstractCreature m) {
+    public void doExtraEffects(AbstractCard card, AbstractPlayer p, AbstractCreature m, UseCardAction useAction) {
         AbstractDungeon.actionManager.addToBottom(new DamageAction(m, new DamageInfo(p, value(card))));
     }
 
