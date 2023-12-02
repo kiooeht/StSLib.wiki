@@ -10,8 +10,6 @@ Example:
 
   This would make the damage numbers blue instead of red.  It would also make the damage numbers fade to white more slowly than normal.  When you are setting a color, you MUST make sure to use a copy instead of the original color, or you can break other vfx.
 
-```
-
 Example:
 ```
     AbstractGameAction action = new DamageAction(m, info);
