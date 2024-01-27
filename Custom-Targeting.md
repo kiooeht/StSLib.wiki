@@ -60,4 +60,4 @@ Then, in the `use` method, access where you've stored the card's target. In the 
     }
 ```
 
-You should always include a null check for safety. It's hard to guarantee that the card won't get played through some unusual method that doesn't target it, such as Mayhem, which only assigns a random monster target.
+You should always include a null check for safety. It's hard to guarantee that the card won't get played through some unusual method that doesn't target it, such as Mayhem, which only assigns a random monster target. Depending on your setup, you could have `getTarget` return a random valid target if it would return null.
