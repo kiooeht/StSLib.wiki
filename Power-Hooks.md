@@ -15,6 +15,7 @@ TwoAmountPower | Not a hook, allows a power to have two numbers on it.
 DamageModApplyingPower | Hook for when a DamageInfo is created with the owner as the source with the purpose of applying Damage Mods.
 OnCreateBlockInstancePower | Hook for when the owner gains Block with the purpose of applying Block Mods.
 OnDrawPileShufflePower | Hook for when the draw pile gets shuffled.
+OnCreateCardInterface | Hook for when a card is created during combat.
 
 For any of these, add them as an interface your power implements.
 ```Java
