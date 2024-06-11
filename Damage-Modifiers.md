@@ -289,7 +289,7 @@ public class PoisonDamage extends AbstractDamageModifier {
 
     //A simple override allows this damage to directly ignore any Block the target has
     @Override
-    public boolean ignoresBlock() {
+    public boolean ignoresBlock(AbstractCreature target) {
         return true;
     }
 
