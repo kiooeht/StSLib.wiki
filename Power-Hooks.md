@@ -1,6 +1,6 @@
 Interface Name | Description
 --- | ---
-BeforeRenderIntentRelic | Hook for the check if Intent should be rendered.
+BeforeRenderIntentPower | Hook for the check if Intent should be rendered.
 BetterOnApplyPowerPower | An improvement to the onApplyPower hook. Allows you to negate the power being applied and change the stack amount.
 BetterOnExhaustPower | An improvement to the onExhaust hook. Includes what CardGroup the card comes from and works for powers on monsters.
 OnLoseBlockPower | Hook for when the owner loses Block.
