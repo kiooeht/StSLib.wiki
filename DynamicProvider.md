@@ -1,4 +1,4 @@
-A system is(will be once PR accepted) in place to allow you to more easily make use of Basemod's dynamic variables system in a way that need not be attached to any specific self-implementation on a card. You could use Dynamic Provider to make a power or a card modifier use a dynamic variable on a card, for example, and `DynamicDynamicVariable` will handle all the overhead of making sure the right value finds the right dynamic variable.
+A system is in place to allow you to more easily make use of Basemod's dynamic variables system in a way that need not be attached to any specific self-implementation on a card. You could use Dynamic Provider to make a power or a card modifier use a dynamic variable on a card, for example, and `DynamicDynamicVariable` will handle all the overhead of making sure the right value finds the right dynamic variable.
 
 To make use of this, you simply implement `DynamicProvider` on any class and handle the inherited methods the way you would handle a dynamic variable's methods, except attached to your class. Additionally, you are required to implement an `UUID` variable to uniquely identify the proper instance of `DynamicProvider`.
 
