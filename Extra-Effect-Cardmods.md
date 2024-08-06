@@ -40,4 +40,4 @@ public class ExampleExtraEffect extends ExtraEffectModifier {
 The above code results in this when applied to a strike, including automatic stacking behavior:
 ![example code shown in game screenshot](https://i.imgur.com/TrCpO8d.png)
 
-Full documentation of the features available to `ExtraEffectModifier` can be found in its javadocs [here](https://github.com/NellyDevo/StSLib/blob/dynamic-dynamics-and-extra-effects/src/main/java/com/evacipated/cardcrawl/mod/stslib/extraeffects/ExtraEffectModifier.java). TODO: CHANGE LINK TO NORMAL BRANCH.
+Full documentation of the features available to `ExtraEffectModifier` can be found in its javadocs [here](https://github.com/kiooeht/StSLib/blob/master/src/main/java/com/evacipated/cardcrawl/mod/stslib/extraeffects/ExtraEffectModifier.java).
