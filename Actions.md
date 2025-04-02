@@ -9,4 +9,6 @@ EvokeSpecificOrbAction | Evokes a given orb.
 TriggerPassiveAction | Triggers the passive ability of a given orb.
 SelectCardsAction | Select cards in a grid to do what you want.
 SelectCardsInHandAction | Select cards in hand. Visually same as Armaments, True Grit etc.
+MultiGroupSelectAction | Select cards from multiple groups (hand, draw, discard). Opens a modified grid select that shows what groups cards are in.
+MultiGroupMoveAction | Select cards from multiple groups (hand, draw, discard) to move to another group.
 DamageCallbackAction | Allows to easily make effects that deal with "unblocked damage dealt", eg. Wallop.
