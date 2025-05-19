@@ -48,7 +48,7 @@ You can see this [here](https://github.com/kiooeht/StSLib/blob/master/src/main/j
 ## Using Custom Targeting
 
 First, it would need to use the `CardTarget`. Set the card's CardTarget to your defined enum like you would with any other targeting option.
-Then, in the `use` method, access where you've stored the card's target. In the case of `SelfOrEnemyTargeting`, it might look like
+Then, in the `use` method, access where you've stored the card's target. In the case of `SelfOrEnemyTargeting`, you would set the card's target to `SelfOrEnemyTargeting.SELF_OR_ENEMY`, and the card's `use` might look something like
 ```
     public void use(AbstractPlayer p, AbstractMonster m) {
         AbstractCreature target = SelfOrEnemyTargeting.getTarget(this);
