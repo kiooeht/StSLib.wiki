@@ -43,7 +43,7 @@ In [this](https://github.com/kiooeht/StSLib/blob/master/src/main/java/com/evacip
 Then there's the [getHovered](https://github.com/kiooeht/StSLib/blob/master/src/main/java/com/evacipated/cardcrawl/mod/stslib/cards/targeting/SelfOrEnemyTargeting.java#L57), [clearHovered](https://github.com/kiooeht/StSLib/blob/master/src/main/java/com/evacipated/cardcrawl/mod/stslib/cards/targeting/SelfOrEnemyTargeting.java#L62), and [hasTarget](https://github.com/kiooeht/StSLib/blob/master/src/main/java/com/evacipated/cardcrawl/mod/stslib/cards/targeting/SelfOrEnemyTargeting.java#L31) methods. These are relatively self-explanatory, just performing basic actions on the hovered target variable.
 
 Then the last step: registering it. This can be done at basically any time, but `postInitialize` is a good option.
-You can see this [here](https://github.com/kiooeht/StSLib/blob/master/src/main/java/com/evacipated/cardcrawl/mod/stslib/StSLib.java#L61); register your `CardTarget` and an instance of your `TargetHandler`.
+You can see this [here](https://github.com/kiooeht/StSLib/blob/master/src/main/java/com/evacipated/cardcrawl/mod/stslib/StSLib.java#L72); register your `CardTarget` and an instance of your `TargetHandler`.
 
 ## Using Custom Targeting
 
