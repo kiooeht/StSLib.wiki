@@ -26,14 +26,14 @@ public class LeechDamage extends AbstractDamageModifier {
         }
     }
 
-    //This hook allows up to add a custom tooltip to any cards it is added to.
+    //This hook allows up to add custom tooltips to any cards it is added to.
     //In this case, we are using cardstrings to get the localized data
     @Override
-    public TooltipInfo getCustomTooltip() {
+    public ArrayList<TooltipInfo> getCustomTooltips() {
         if (leechTooltip == null) {
             leechTooltip = new TooltipInfo(cardStrings.DESCRIPTION, cardStrings.EXTENDED_DESCRIPTION[0]);
         }
-        return leechTooltip;
+        return new ArrayList<>(Arrays.asList(leechTooltip));
     }
 
     //This allows us to add an stslib descriptor to the card
@@ -45,10 +45,15 @@ public class LeechDamage extends AbstractDamageModifier {
 
     //Overriding this to true tells us that this damage mod is considered part of the card and not just something added on to the card later.
     //If you ever add a damage modifier during the initialization of a card, it should be inherent. 
+    @Override
     public boolean isInherent() {
         return true;
     }
 
+    @Override
+    public AbstractDamageModifier makeCopy() {
+        return new LeechDamage();
+    }
 }
 ```
 **Accompanying Json** - Using an icon is optional
@@ -302,11 +307,11 @@ public class PoisonDamage extends AbstractDamageModifier {
     }
 
     @Override
-    public TooltipInfo getCustomTooltip() {
+    public ArrayList<TooltipInfo> getCustomTooltips() {
         if (poisonTooltip == null) {
             poisonTooltip = new TooltipInfo(cardStrings.DESCRIPTION, cardStrings.EXTENDED_DESCRIPTION[0]);
         }
-        return poisonTooltip;
+        return new ArrayList<>(Arrays.asList(poisonTooltip));
     }
 
     @Override
@@ -314,8 +319,14 @@ public class PoisonDamage extends AbstractDamageModifier {
         return cardStrings.NAME;
     }
 
+    @Override
     public boolean isInherent() {
         return true;
+    }
+
+    @Override
+    public AbstractDamageModifier makeCopy() {
+        return new PoisonDamage(this.automaticBindingForCards);
     }
 }
 ```
